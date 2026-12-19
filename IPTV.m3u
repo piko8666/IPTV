@@ -1,615 +1,615 @@
 #EXTM3U x-tvg-url="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/e.xml"
 
 #EXTM3U
-#EXTINF:-1 group-title="地方频道",凤凰卫视
+#EXTINF:-1 group-title="港澳台频道",凤凰卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=1
-#EXTINF:-1 group-title="地方频道",凤凰卫视
+#EXTINF:-1 group-title="港澳台频道",凤凰卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=2
-#EXTINF:-1 group-title="地方频道",中天新闻
+#EXTINF:-1 group-title="新闻频道",中天新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=3
-#EXTINF:-1 group-title="地方频道",博斯运动1
+#EXTINF:-1 group-title="体育频道",博斯运动1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=4
-#EXTINF:-1 group-title="地方频道",FIGHT TV
+#EXTINF:-1 group-title="体育频道",FIGHT TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=5
-#EXTINF:-1 group-title="地方频道",重庆卫视
+#EXTINF:-1 group-title="卫视频道",重庆卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=6
-#EXTINF:-1 group-title="地方频道",大联盟1台
+#EXTINF:-1 group-title="体育频道",大联盟1台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=8
-#EXTINF:-1 group-title="地方频道",CCTV1
+#EXTINF:-1 group-title="央视频道",CCTV1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=10
-#EXTINF:-1 group-title="地方频道",NOW爆谷台
+#EXTINF:-1 group-title="电影/剧集频道",NOW爆谷台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=15
-#EXTINF:-1 group-title="地方频道",剪贴板频道 1
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=1
-#EXTINF:-1 group-title="地方频道",凤凰资讯台
+#EXTINF:-1 group-title="新闻频道",凤凰资讯台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=2
-#EXTINF:-1 group-title="地方频道",中视新闻
+#EXTINF:-1 group-title="新闻频道",中视新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=3
-#EXTINF:-1 group-title="地方频道",博斯运动2
+#EXTINF:-1 group-title="体育频道",博斯运动2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=4
-#EXTINF:-1 group-title="地方频道",TNT SPORTS1
+#EXTINF:-1 group-title="体育频道",TNT SPORTS1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=5
-#EXTINF:-1 group-title="地方频道",天津卫视
+#EXTINF:-1 group-title="卫视频道",天津卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=6
-#EXTINF:-1 group-title="地方频道",大联盟2
+#EXTINF:-1 group-title="体育频道",大联盟2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=8
-#EXTINF:-1 group-title="地方频道",CCTV2
+#EXTINF:-1 group-title="央视频道",CCTV2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=10
-#EXTINF:-1 group-title="地方频道",NOW星影台
+#EXTINF:-1 group-title="电影/剧集频道",NOW星影台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=15
-#EXTINF:-1 group-title="地方频道",凤凰香港台
+#EXTINF:-1 group-title="港澳台频道",凤凰香港台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=2
-#EXTINF:-1 group-title="地方频道",CTS华视新闻
+#EXTINF:-1 group-title="新闻频道",CTS华视新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=3
-#EXTINF:-1 group-title="地方频道",博斯高球1
+#EXTINF:-1 group-title="体育频道",博斯高球1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=4
-#EXTINF:-1 group-title="地方频道",HokkoTV
+#EXTINF:-1 group-title="综合/其他",HokkoTV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=5
-#EXTINF:-1 group-title="地方频道",广西卫视
+#EXTINF:-1 group-title="卫视频道",广西卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=6
-#EXTINF:-1 group-title="地方频道",足球1台
+#EXTINF:-1 group-title="体育频道",足球1台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=8
-#EXTINF:-1 group-title="地方频道",CCTV3
+#EXTINF:-1 group-title="央视频道",CCTV3
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=10
-#EXTINF:-1 group-title="地方频道",Viu TV
+#EXTINF:-1 group-title="港澳台频道",Viu TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=15
-#EXTINF:-1 group-title="地方频道",翡翠台
+#EXTINF:-1 group-title="港澳台频道",翡翠台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=2
-#EXTINF:-1 group-title="地方频道",镜新闻
+#EXTINF:-1 group-title="新闻频道",镜新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=3
-#EXTINF:-1 group-title="地方频道",博斯高球2
+#EXTINF:-1 group-title="体育频道",博斯高球2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=4
-#EXTINF:-1 group-title="地方频道",SKY Sport
+#EXTINF:-1 group-title="体育频道",SKY Sport
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=5
-#EXTINF:-1 group-title="地方频道",江苏卫视
+#EXTINF:-1 group-title="卫视频道",江苏卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=6
-#EXTINF:-1 group-title="地方频道",Hami WBC1台
+#EXTINF:-1 group-title="体育频道",Hami WBC1台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=8
-#EXTINF:-1 group-title="地方频道",CCTV4
+#EXTINF:-1 group-title="央视频道",CCTV4
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=10
-#EXTINF:-1 group-title="地方频道",NOW SPORTS641
+#EXTINF:-1 group-title="体育频道",NOW SPORTS641
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=15
-#EXTINF:-1 group-title="地方频道",无线新闻台
+#EXTINF:-1 group-title="新闻频道",无线新闻台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=2
-#EXTINF:-1 group-title="地方频道",东森新闻
+#EXTINF:-1 group-title="新闻频道",东森新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=3
-#EXTINF:-1 group-title="地方频道",博斯魅力
+#EXTINF:-1 group-title="体育频道",博斯魅力
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=4
-#EXTINF:-1 group-title="地方频道",Astro Fooball
+#EXTINF:-1 group-title="体育频道",Astro Fooball
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=5
-#EXTINF:-1 group-title="地方频道",江西卫视
+#EXTINF:-1 group-title="卫视频道",江西卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=6
-#EXTINF:-1 group-title="地方频道",Hami 体育1台
+#EXTINF:-1 group-title="体育频道",Hami 体育1台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=8
-#EXTINF:-1 group-title="地方频道",CCTV5
+#EXTINF:-1 group-title="央视频道",CCTV5
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=10
-#EXTINF:-1 group-title="地方频道",NOW SPORTS1
+#EXTINF:-1 group-title="体育频道",NOW SPORTS1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=15
-#EXTINF:-1 group-title="地方频道",翡翠台
+#EXTINF:-1 group-title="港澳台频道",翡翠台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=1
-#EXTINF:-1 group-title="地方频道",TVB+
+#EXTINF:-1 group-title="港澳台频道",TVB+
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=2
-#EXTINF:-1 group-title="地方频道",寰宇新闻
+#EXTINF:-1 group-title="新闻频道",寰宇新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=3
-#EXTINF:-1 group-title="地方频道",博斯网球
+#EXTINF:-1 group-title="体育频道",博斯网球
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=4
-#EXTINF:-1 group-title="地方频道",ELTV生活英语台
+#EXTINF:-1 group-title="纪录/科教频道",ELTV生活英语台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=5
-#EXTINF:-1 group-title="地方频道",安徽卫视
+#EXTINF:-1 group-title="卫视频道",安徽卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=6
-#EXTINF:-1 group-title="地方频道",HBLTV1台
+#EXTINF:-1 group-title="体育频道",HBLTV1台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=8
-#EXTINF:-1 group-title="地方频道",CCTV5+
+#EXTINF:-1 group-title="央视频道",CCTV5+
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=10
-#EXTINF:-1 group-title="地方频道",NOW SPORTS TV
+#EXTINF:-1 group-title="体育频道",NOW SPORTS TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=15
-#EXTINF:-1 group-title="地方频道",剪贴板频道 2
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=2
-#EXTINF:-1 group-title="地方频道",民视新闻台
+#EXTINF:-1 group-title="新闻频道",民视新闻台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=3
-#EXTINF:-1 group-title="地方频道",博斯无限
+#EXTINF:-1 group-title="体育频道",博斯无限
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=4
-#EXTINF:-1 group-title="地方频道",Live互动英语
+#EXTINF:-1 group-title="纪录/科教频道",Live互动英语
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=5
-#EXTINF:-1 group-title="地方频道",浙江卫视
+#EXTINF:-1 group-title="卫视频道",浙江卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=6
-#EXTINF:-1 group-title="地方频道",ELTA日韩
+#EXTINF:-1 group-title="电影/剧集频道",ELTA日韩
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=8
-#EXTINF:-1 group-title="地方频道",CCTV6
+#EXTINF:-1 group-title="央视频道",CCTV6
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=10
-#EXTINF:-1 group-title="地方频道",NOW SPORTS TV
+#EXTINF:-1 group-title="体育频道",NOW SPORTS TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=15
-#EXTINF:-1 group-title="地方频道",剪贴板频道 1
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=1
-#EXTINF:-1 group-title="地方频道",寰宇台湾台
+#EXTINF:-1 group-title="港澳台频道",寰宇台湾台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=3
-#EXTINF:-1 group-title="地方频道",博斯无限2
+#EXTINF:-1 group-title="体育频道",博斯无限2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=4
-#EXTINF:-1 group-title="地方频道",生活台
+#EXTINF:-1 group-title="综合/其他",生活台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=5
-#EXTINF:-1 group-title="地方频道",海南卫视
+#EXTINF:-1 group-title="卫视频道",海南卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=6
-#EXTINF:-1 group-title="地方频道",HBLTV2
+#EXTINF:-1 group-title="体育频道",HBLTV2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=8
-#EXTINF:-1 group-title="地方频道",CCTV7
+#EXTINF:-1 group-title="央视频道",CCTV7
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=10
-#EXTINF:-1 group-title="地方频道",MYTV SUPER
+#EXTINF:-1 group-title="港澳台频道",MYTV SUPER
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=1
-#EXTINF:-1 group-title="地方频道",澳视澳门
+#EXTINF:-1 group-title="港澳台频道",澳视澳门
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=2
-#EXTINF:-1 group-title="地方频道",TVBS新闻
+#EXTINF:-1 group-title="新闻频道",TVBS新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=3
-#EXTINF:-1 group-title="地方频道",纬来综合
+#EXTINF:-1 group-title="港澳台频道",纬来综合
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=4
-#EXTINF:-1 group-title="地方频道",黄金华剧台
+#EXTINF:-1 group-title="电影/剧集频道",黄金华剧台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=5
-#EXTINF:-1 group-title="地方频道",河南卫视
+#EXTINF:-1 group-title="卫视频道",河南卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育MAX5
+#EXTINF:-1 group-title="体育频道",ELTA体育MAX5
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=8
-#EXTINF:-1 group-title="地方频道",无线新闻台
+#EXTINF:-1 group-title="新闻频道",无线新闻台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=9
-#EXTINF:-1 group-title="地方频道",CCTV8
+#EXTINF:-1 group-title="央视频道",CCTV8
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=10
-#EXTINF:-1 group-title="地方频道",TVB娱乐新闻台
+#EXTINF:-1 group-title="港澳台频道",TVB娱乐新闻台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=1
-#EXTINF:-1 group-title="地方频道",三立LIVE
+#EXTINF:-1 group-title="新闻频道",三立LIVE
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=3
-#EXTINF:-1 group-title="地方频道",纬来育乐
+#EXTINF:-1 group-title="港澳台频道",纬来育乐
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=4
-#EXTINF:-1 group-title="地方频道",翡翠台
+#EXTINF:-1 group-title="港澳台频道",翡翠台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=5
-#EXTINF:-1 group-title="地方频道",河北卫视
+#EXTINF:-1 group-title="卫视频道",河北卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育1台
+#EXTINF:-1 group-title="体育频道",ELTA体育1台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=8
-#EXTINF:-1 group-title="地方频道",TVB+
+#EXTINF:-1 group-title="港澳台频道",TVB+
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=9
-#EXTINF:-1 group-title="地方频道",CCTV9
+#EXTINF:-1 group-title="央视频道",CCTV9
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=10
-#EXTINF:-1 group-title="地方频道",MYTV SUPER
+#EXTINF:-1 group-title="港澳台频道",MYTV SUPER
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=1
-#EXTINF:-1 group-title="地方频道",VIU TV
+#EXTINF:-1 group-title="港澳台频道",VIU TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=2
-#EXTINF:-1 group-title="地方频道",三立新闻
+#EXTINF:-1 group-title="新闻频道",三立新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=3
-#EXTINF:-1 group-title="地方频道",纬来戏剧
+#EXTINF:-1 group-title="电影/剧集频道",纬来戏剧
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=4
-#EXTINF:-1 group-title="地方频道",贵州卫视
+#EXTINF:-1 group-title="卫视频道",贵州卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育2台
+#EXTINF:-1 group-title="体育频道",ELTA体育2台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=8
-#EXTINF:-1 group-title="地方频道",广东珠江
+#EXTINF:-1 group-title="卫视频道",广东珠江
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=9
-#EXTINF:-1 group-title="地方频道",CCTV10
+#EXTINF:-1 group-title="央视频道",CCTV10
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=10
-#EXTINF:-1 group-title="地方频道",MYTV SUPER
+#EXTINF:-1 group-title="港澳台频道",MYTV SUPER
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=1
-#EXTINF:-1 group-title="地方频道",VIUTV 6
+#EXTINF:-1 group-title="港澳台频道",VIUTV 6
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=2
-#EXTINF:-1 group-title="地方频道",华视CTS
+#EXTINF:-1 group-title="港澳台频道",华视CTS
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=3
-#EXTINF:-1 group-title="地方频道",纬来日本
+#EXTINF:-1 group-title="港澳台频道",纬来日本
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=4
-#EXTINF:-1 group-title="地方频道",TVB J1
+#EXTINF:-1 group-title="港澳台频道",TVB J1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=5
-#EXTINF:-1 group-title="地方频道",四川卫视
+#EXTINF:-1 group-title="卫视频道",四川卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育3台
+#EXTINF:-1 group-title="体育频道",ELTA体育3台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=8
-#EXTINF:-1 group-title="地方频道",TVB+
+#EXTINF:-1 group-title="港澳台频道",TVB+
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=9
-#EXTINF:-1 group-title="地方频道",CCTV11
+#EXTINF:-1 group-title="央视频道",CCTV11
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=10
-#EXTINF:-1 group-title="地方频道",美亚电影台
+#EXTINF:-1 group-title="电影/剧集频道",美亚电影台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
-#EXTINF:-1 group-title="地方频道",HOY76
+#EXTINF:-1 group-title="港澳台频道",HOY76
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=2
-#EXTINF:-1 group-title="地方频道",民视
+#EXTINF:-1 group-title="港澳台频道",民视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=3
-#EXTINF:-1 group-title="地方频道",纬来体育
+#EXTINF:-1 group-title="体育频道",纬来体育
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=4
-#EXTINF:-1 group-title="地方频道",TVB1
+#EXTINF:-1 group-title="港澳台频道",TVB1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=5
-#EXTINF:-1 group-title="地方频道",云南卫视
+#EXTINF:-1 group-title="卫视频道",云南卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育4台
+#EXTINF:-1 group-title="体育频道",ELTA体育4台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=8
-#EXTINF:-1 group-title="地方频道",大湾区卫视
+#EXTINF:-1 group-title="卫视频道",大湾区卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=9
-#EXTINF:-1 group-title="地方频道",CCTV12
+#EXTINF:-1 group-title="央视频道",CCTV12
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=10
-#EXTINF:-1 group-title="地方频道",NOW SPORTS1
+#EXTINF:-1 group-title="体育频道",NOW SPORTS1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=15
-#EXTINF:-1 group-title="地方频道",Thrill
+#EXTINF:-1 group-title="电影/剧集频道",Thrill
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=1
-#EXTINF:-1 group-title="地方频道",HOY78
+#EXTINF:-1 group-title="港澳台频道",HOY78
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=2
-#EXTINF:-1 group-title="地方频道",中天亚洲台
+#EXTINF:-1 group-title="港澳台频道",中天亚洲台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=4
-#EXTINF:-1 group-title="地方频道",HOY77
+#EXTINF:-1 group-title="港澳台频道",HOY77
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=5
-#EXTINF:-1 group-title="地方频道",山东卫视
+#EXTINF:-1 group-title="卫视频道",山东卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育MAX1
+#EXTINF:-1 group-title="体育频道",ELTA体育MAX1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=8
-#EXTINF:-1 group-title="地方频道",CCTV13
+#EXTINF:-1 group-title="央视频道",CCTV13
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=10
-#EXTINF:-1 group-title="地方频道",NOW SPORTS2
+#EXTINF:-1 group-title="体育频道",NOW SPORTS2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=15
-#EXTINF:-1 group-title="地方频道",RTHK32
+#EXTINF:-1 group-title="港澳台频道",RTHK32
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=2
-#EXTINF:-1 group-title="地方频道",台视
+#EXTINF:-1 group-title="港澳台频道",台视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=3
-#EXTINF:-1 group-title="地方频道",MAGELLAN TV
+#EXTINF:-1 group-title="纪录/科教频道",MAGELLAN TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=4
-#EXTINF:-1 group-title="地方频道",RTHK31
+#EXTINF:-1 group-title="港澳台频道",RTHK31
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=5
-#EXTINF:-1 group-title="地方频道",山西卫视
+#EXTINF:-1 group-title="卫视频道",山西卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育MAX2
+#EXTINF:-1 group-title="体育频道",ELTA体育MAX2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=8
-#EXTINF:-1 group-title="地方频道",剪贴板频道 10
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 10
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=10
-#EXTINF:-1 group-title="地方频道",NOW SPORTS3
+#EXTINF:-1 group-title="体育频道",NOW SPORTS3
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=15
-#EXTINF:-1 group-title="地方频道",POP C
+#EXTINF:-1 group-title="电影/剧集频道",POP C
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=1
-#EXTINF:-1 group-title="地方频道",NOW 新闻台
+#EXTINF:-1 group-title="新闻频道",NOW 新闻台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=2
-#EXTINF:-1 group-title="地方频道",CTV中视
+#EXTINF:-1 group-title="港澳台频道",CTV中视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=3
-#EXTINF:-1 group-title="地方频道",公视戏剧
+#EXTINF:-1 group-title="电影/剧集频道",公视戏剧
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=4
-#EXTINF:-1 group-title="地方频道",MYTV SUPER
+#EXTINF:-1 group-title="港澳台频道",MYTV SUPER
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=5
-#EXTINF:-1 group-title="地方频道",甘肃卫视
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育MAX3
+#EXTINF:-1 group-title="体育频道",ELTA体育MAX3
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=8
-#EXTINF:-1 group-title="地方频道",CCTV15
+#EXTINF:-1 group-title="央视频道",CCTV15
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=10
-#EXTINF:-1 group-title="地方频道",NOW SPORTS4
+#EXTINF:-1 group-title="体育频道",NOW SPORTS4
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=15
-#EXTINF:-1 group-title="地方频道",MYTV SUPER
+#EXTINF:-1 group-title="港澳台频道",MYTV SUPER
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=1
-#EXTINF:-1 group-title="地方频道",剪贴板频道 2
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=2
-#EXTINF:-1 group-title="地方频道",TVBS
+#EXTINF:-1 group-title="港澳台频道",TVBS
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=3
-#EXTINF:-1 group-title="地方频道",台湾戏剧台
+#EXTINF:-1 group-title="电影/剧集频道",台湾戏剧台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=4
-#EXTINF:-1 group-title="地方频道",翡翠剧集台
+#EXTINF:-1 group-title="电影/剧集频道",翡翠剧集台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=5
-#EXTINF:-1 group-title="地方频道",吉林卫视
+#EXTINF:-1 group-title="卫视频道",吉林卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育MAX4
+#EXTINF:-1 group-title="体育频道",ELTA体育MAX4
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=8
-#EXTINF:-1 group-title="地方频道",CCTV16
+#EXTINF:-1 group-title="央视频道",CCTV16
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=10
-#EXTINF:-1 group-title="地方频道",W sport
+#EXTINF:-1 group-title="体育频道",W sport
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=15
-#EXTINF:-1 group-title="地方频道",MYTV 18
+#EXTINF:-1 group-title="港澳台频道",MYTV 18
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=1
-#EXTINF:-1 group-title="地方频道",NOW 爆谷台
+#EXTINF:-1 group-title="电影/剧集频道",NOW 爆谷台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=2
-#EXTINF:-1 group-title="地方频道",TVBS 精彩台
+#EXTINF:-1 group-title="港澳台频道",TVBS 精彩台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=3
-#EXTINF:-1 group-title="地方频道",AMC电影台
+#EXTINF:-1 group-title="电影/剧集频道",AMC电影台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=4
-#EXTINF:-1 group-title="地方频道",MYTV SUPER
+#EXTINF:-1 group-title="港澳台频道",MYTV SUPER
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=5
-#EXTINF:-1 group-title="地方频道",辽宁卫视
+#EXTINF:-1 group-title="卫视频道",辽宁卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=6
-#EXTINF:-1 group-title="地方频道",台视新闻
+#EXTINF:-1 group-title="新闻频道",台视新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=8
-#EXTINF:-1 group-title="地方频道",CCTV17
+#EXTINF:-1 group-title="央视频道",CCTV17
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=10
-#EXTINF:-1 group-title="地方频道",NOW TV168
+#EXTINF:-1 group-title="港澳台频道",NOW TV168
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=15
-#EXTINF:-1 group-title="地方频道",TVB
+#EXTINF:-1 group-title="港澳台频道",TVB
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=1
-#EXTINF:-1 group-title="地方频道",NOW 星影台
+#EXTINF:-1 group-title="电影/剧集频道",NOW 星影台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=2
-#EXTINF:-1 group-title="地方频道",TVBS欢乐台
+#EXTINF:-1 group-title="港澳台频道",TVBS欢乐台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=3
-#EXTINF:-1 group-title="地方频道",MCE
+#EXTINF:-1 group-title="综合/其他",MCE
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=4
-#EXTINF:-1 group-title="地方频道",MYTV SUPER
+#EXTINF:-1 group-title="港澳台频道",MYTV SUPER
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=5
-#EXTINF:-1 group-title="地方频道",陕西卫视
+#EXTINF:-1 group-title="卫视频道",陕西卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=6
-#EXTINF:-1 group-title="地方频道",三立新闻
+#EXTINF:-1 group-title="新闻频道",三立新闻
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=8
-#EXTINF:-1 group-title="地方频道",DAZN
+#EXTINF:-1 group-title="体育频道",DAZN
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=10
-#EXTINF:-1 group-title="地方频道",NOW SPORTS7
+#EXTINF:-1 group-title="体育频道",NOW SPORTS7
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=15
-#EXTINF:-1 group-title="地方频道",剪贴板频道 1
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=1
-#EXTINF:-1 group-title="地方频道",NOW 星影台
+#EXTINF:-1 group-title="电影/剧集频道",NOW 星影台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=2
-#EXTINF:-1 group-title="地方频道",ELTA综合
+#EXTINF:-1 group-title="港澳台频道",ELTA综合
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=3
-#EXTINF:-1 group-title="地方频道",FGM GOLD
+#EXTINF:-1 group-title="综合/其他",FGM GOLD
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=4
-#EXTINF:-1 group-title="地方频道",黑龙江卫视
+#EXTINF:-1 group-title="卫视频道",黑龙江卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=6
-#EXTINF:-1 group-title="地方频道",ELTA体育MAX6
+#EXTINF:-1 group-title="体育频道",ELTA体育MAX6
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=8
-#EXTINF:-1 group-title="地方频道",NOW GOLF2
+#EXTINF:-1 group-title="体育频道",NOW GOLF2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=15
-#EXTINF:-1 group-title="地方频道",TVB
+#EXTINF:-1 group-title="港澳台频道",TVB
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=1
-#EXTINF:-1 group-title="地方频道",NOW 爆谷台
+#EXTINF:-1 group-title="电影/剧集频道",NOW 爆谷台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=2
-#EXTINF:-1 group-title="地方频道",ELTA宠物运动
+#EXTINF:-1 group-title="体育频道",ELTA宠物运动
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=3
-#EXTINF:-1 group-title="地方频道",KIX
+#EXTINF:-1 group-title="电影/剧集频道",KIX
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=4
-#EXTINF:-1 group-title="地方频道",内蒙古卫视
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=6
-#EXTINF:-1 group-title="地方频道",台视综合
+#EXTINF:-1 group-title="港澳台频道",台视综合
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=8
-#EXTINF:-1 group-title="地方频道",NOW GOLF3
+#EXTINF:-1 group-title="体育频道",NOW GOLF3
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=15
-#EXTINF:-1 group-title="地方频道",TVB
+#EXTINF:-1 group-title="港澳台频道",TVB
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=1
-#EXTINF:-1 group-title="地方频道",靖天卡通台
+#EXTINF:-1 group-title="少儿/动漫频道",靖天卡通台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=3
-#EXTINF:-1 group-title="地方频道",tvN
+#EXTINF:-1 group-title="电影/剧集频道",tvN
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=4
-#EXTINF:-1 group-title="地方频道",翡翠台
+#EXTINF:-1 group-title="港澳台频道",翡翠台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=5
-#EXTINF:-1 group-title="地方频道",西藏卫视
+#EXTINF:-1 group-title="卫视频道",西藏卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=6
-#EXTINF:-1 group-title="地方频道",Hami体育2台
+#EXTINF:-1 group-title="体育频道",Hami体育2台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=8
-#EXTINF:-1 group-title="地方频道",剪贴板频道 15
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 15
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=15
-#EXTINF:-1 group-title="地方频道",TVB
+#EXTINF:-1 group-title="港澳台频道",TVB
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=1
-#EXTINF:-1 group-title="地方频道",靖洋卡通台
+#EXTINF:-1 group-title="少儿/动漫频道",靖洋卡通台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=3
-#EXTINF:-1 group-title="地方频道",Rock Action
+#EXTINF:-1 group-title="电影/剧集频道",Rock Action
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=4
-#EXTINF:-1 group-title="地方频道",青海卫视
+#EXTINF:-1 group-title="卫视频道",青海卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=6
-#EXTINF:-1 group-title="地方频道",中视菁彩
+#EXTINF:-1 group-title="港澳台频道",中视菁彩
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=8
-#EXTINF:-1 group-title="地方频道",NOW SPORTS PRIME
+#EXTINF:-1 group-title="体育频道",NOW SPORTS PRIME
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=15
-#EXTINF:-1 group-title="地方频道",剪贴板频道 1
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=1
-#EXTINF:-1 group-title="地方频道",靖洋戏剧台
+#EXTINF:-1 group-title="电影/剧集频道",靖洋戏剧台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=3
-#EXTINF:-1 group-title="地方频道",ROCK
+#EXTINF:-1 group-title="综合/其他",ROCK
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=4
-#EXTINF:-1 group-title="地方频道",中国电影频道
+#EXTINF:-1 group-title="电影/剧集频道",中国电影频道
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=5
-#EXTINF:-1 group-title="地方频道",宁夏卫视
+#EXTINF:-1 group-title="卫视频道",宁夏卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=6
-#EXTINF:-1 group-title="地方频道",靖天中文台
+#EXTINF:-1 group-title="港澳台频道",靖天中文台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=8
-#EXTINF:-1 group-title="地方频道",VIU TV
+#EXTINF:-1 group-title="港澳台频道",VIU TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=15
-#EXTINF:-1 group-title="地方频道",TVB
+#EXTINF:-1 group-title="港澳台频道",TVB
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=1
-#EXTINF:-1 group-title="地方频道",NOW SPORTS PRIME
+#EXTINF:-1 group-title="体育频道",NOW SPORTS PRIME
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=2
-#EXTINF:-1 group-title="地方频道",靖天综合台
+#EXTINF:-1 group-title="港澳台频道",靖天综合台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=3
-#EXTINF:-1 group-title="地方频道",ROCK STREAM
+#EXTINF:-1 group-title="综合/其他",ROCK STREAM
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=4
-#EXTINF:-1 group-title="地方频道",Pet Club TV
+#EXTINF:-1 group-title="综合/其他",Pet Club TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=5
-#EXTINF:-1 group-title="地方频道",新疆卫视
+#EXTINF:-1 group-title="卫视频道",新疆卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=6
-#EXTINF:-1 group-title="地方频道",CATCHPLAY
+#EXTINF:-1 group-title="电影/剧集频道",CATCHPLAY
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=8
-#EXTINF:-1 group-title="地方频道",NOW 220
+#EXTINF:-1 group-title="港澳台频道",NOW 220
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=15
-#EXTINF:-1 group-title="地方频道",剪贴板频道 1
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=1
-#EXTINF:-1 group-title="地方频道",NOW
+#EXTINF:-1 group-title="港澳台频道",NOW
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=2
-#EXTINF:-1 group-title="地方频道",靖天资讯台
+#EXTINF:-1 group-title="新闻频道",靖天资讯台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=3
-#EXTINF:-1 group-title="地方频道",电影
+#EXTINF:-1 group-title="电影/剧集频道",电影
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=4
-#EXTINF:-1 group-title="地方频道",剪贴板频道 5
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 5
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=5
-#EXTINF:-1 group-title="地方频道",厦门卫视
+#EXTINF:-1 group-title="卫视频道",厦门卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=6
-#EXTINF:-1 group-title="地方频道",中视经典
+#EXTINF:-1 group-title="港澳台频道",中视经典
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=8
-#EXTINF:-1 group-title="地方频道",NOW
+#EXTINF:-1 group-title="港澳台频道",NOW
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=15
-#EXTINF:-1 group-title="地方频道",东森AMERICA
+#EXTINF:-1 group-title="港澳台频道",东森AMERICA
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=1
-#EXTINF:-1 group-title="地方频道",NOW SPORTS1
+#EXTINF:-1 group-title="体育频道",NOW SPORTS1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=2
-#EXTINF:-1 group-title="地方频道",靖天欢乐台
+#EXTINF:-1 group-title="港澳台频道",靖天欢乐台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=3
-#EXTINF:-1 group-title="地方频道",HITS
+#EXTINF:-1 group-title="电影/剧集频道",HITS
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=4
-#EXTINF:-1 group-title="地方频道",台视财经
+#EXTINF:-1 group-title="财经/购物频道",台视财经
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=5
-#EXTINF:-1 group-title="地方频道",兵团卫视
+#EXTINF:-1 group-title="卫视频道",兵团卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=6
-#EXTINF:-1 group-title="地方频道",NICK JR
+#EXTINF:-1 group-title="少儿/动漫频道",NICK JR
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=8
-#EXTINF:-1 group-title="地方频道",NOW 直播台
+#EXTINF:-1 group-title="新闻频道",NOW 直播台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=15
-#EXTINF:-1 group-title="地方频道",中旺电视
+#EXTINF:-1 group-title="港澳台频道",中旺电视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=1
-#EXTINF:-1 group-title="地方频道",NOW SPORTS1
+#EXTINF:-1 group-title="体育频道",NOW SPORTS1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=2
-#EXTINF:-1 group-title="地方频道",靖天映画
+#EXTINF:-1 group-title="电影/剧集频道",靖天映画
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=3
-#EXTINF:-1 group-title="地方频道",HBO
+#EXTINF:-1 group-title="电影/剧集频道",HBO
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=4
-#EXTINF:-1 group-title="地方频道",延边卫视
+#EXTINF:-1 group-title="卫视频道",延边卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=6
-#EXTINF:-1 group-title="地方频道",Discovery asia
+#EXTINF:-1 group-title="纪录/科教频道",Discovery asia
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=8
-#EXTINF:-1 group-title="地方频道",NOW 新闻台
+#EXTINF:-1 group-title="新闻频道",NOW 新闻台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=15
-#EXTINF:-1 group-title="地方频道",东森美洲
+#EXTINF:-1 group-title="港澳台频道",东森美洲
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=1
-#EXTINF:-1 group-title="地方频道",NOW SPORTS2
+#EXTINF:-1 group-title="体育频道",NOW SPORTS2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=2
-#EXTINF:-1 group-title="地方频道",靖天戏剧台
+#EXTINF:-1 group-title="电影/剧集频道",靖天戏剧台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=3
-#EXTINF:-1 group-title="地方频道",HBO ignature
+#EXTINF:-1 group-title="电影/剧集频道",HBO ignature
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=4
-#EXTINF:-1 group-title="地方频道",IQIYI
+#EXTINF:-1 group-title="电影/剧集频道",IQIYI
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=5
-#EXTINF:-1 group-title="地方频道",农林卫视
+#EXTINF:-1 group-title="卫视频道",农林卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=6
-#EXTINF:-1 group-title="地方频道",非凡商业
+#EXTINF:-1 group-title="财经/购物频道",非凡商业
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=8
-#EXTINF:-1 group-title="地方频道",NOW财经台
+#EXTINF:-1 group-title="财经/购物频道",NOW财经台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=15
-#EXTINF:-1 group-title="地方频道",东森购物
+#EXTINF:-1 group-title="财经/购物频道",东森购物
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=1
-#EXTINF:-1 group-title="地方频道",NOW SPORTS3
+#EXTINF:-1 group-title="体育频道",NOW SPORTS3
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=2
-#EXTINF:-1 group-title="地方频道",靖天电影台
+#EXTINF:-1 group-title="电影/剧集频道",靖天电影台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=3
-#EXTINF:-1 group-title="地方频道",HBO HITS
+#EXTINF:-1 group-title="电影/剧集频道",HBO HITS
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=4
-#EXTINF:-1 group-title="地方频道",寰宇财经台
+#EXTINF:-1 group-title="财经/购物频道",寰宇财经台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=5
-#EXTINF:-1 group-title="地方频道",海峡卫视
+#EXTINF:-1 group-title="卫视频道",海峡卫视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=6
-#EXTINF:-1 group-title="地方频道",华艺中文台
+#EXTINF:-1 group-title="港澳台频道",华艺中文台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=8
-#EXTINF:-1 group-title="地方频道",MUTV
+#EXTINF:-1 group-title="体育频道",MUTV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=15
-#EXTINF:-1 group-title="地方频道",TVBS
+#EXTINF:-1 group-title="港澳台频道",TVBS
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=1
-#EXTINF:-1 group-title="地方频道",靖天育乐台
+#EXTINF:-1 group-title="港澳台频道",靖天育乐台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=3
-#EXTINF:-1 group-title="地方频道",HBO Family
+#EXTINF:-1 group-title="电影/剧集频道",HBO Family
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=4
-#EXTINF:-1 group-title="地方频道",TITV
+#EXTINF:-1 group-title="港澳台频道",TITV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=5
-#EXTINF:-1 group-title="地方频道",CHC 动作电影
+#EXTINF:-1 group-title="电影/剧集频道",CHC 动作电影
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=6
-#EXTINF:-1 group-title="地方频道",CN卡通频道
+#EXTINF:-1 group-title="少儿/动漫频道",CN卡通频道
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=8
-#EXTINF:-1 group-title="地方频道",靖天日本台
+#EXTINF:-1 group-title="港澳台频道",靖天日本台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=3
-#EXTINF:-1 group-title="地方频道",电影
+#EXTINF:-1 group-title="电影/剧集频道",电影
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=4
-#EXTINF:-1 group-title="地方频道",V+ TVI
+#EXTINF:-1 group-title="综合/其他",V+ TVI
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=5
-#EXTINF:-1 group-title="地方频道",CHC影迷电影
+#EXTINF:-1 group-title="电影/剧集频道",CHC影迷电影
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=6
-#EXTINF:-1 group-title="地方频道",空中英语教室
+#EXTINF:-1 group-title="纪录/科教频道",空中英语教室
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=8
-#EXTINF:-1 group-title="地方频道",PREMIE SPORTS
+#EXTINF:-1 group-title="体育频道",PREMIE SPORTS
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=15
-#EXTINF:-1 group-title="地方频道",靖天国际台
+#EXTINF:-1 group-title="港澳台频道",靖天国际台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=3
-#EXTINF:-1 group-title="地方频道",电影
+#EXTINF:-1 group-title="电影/剧集频道",电影
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=4
-#EXTINF:-1 group-title="地方频道",Global Trekker
+#EXTINF:-1 group-title="纪录/科教频道",Global Trekker
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=5
-#EXTINF:-1 group-title="地方频道",CHC家庭影院
+#EXTINF:-1 group-title="电影/剧集频道",CHC家庭影院
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=6
-#EXTINF:-1 group-title="地方频道",CART NITO
+#EXTINF:-1 group-title="少儿/动漫频道",CART NITO
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=8
-#EXTINF:-1 group-title="地方频道",NOW SPORTS TV
+#EXTINF:-1 group-title="体育频道",NOW SPORTS TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=15
-#EXTINF:-1 group-title="地方频道",NOW SPORTS7
+#EXTINF:-1 group-title="体育频道",NOW SPORTS7
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=2
-#EXTINF:-1 group-title="地方频道",龙华卡通
+#EXTINF:-1 group-title="少儿/动漫频道",龙华卡通
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=3
-#EXTINF:-1 group-title="地方频道",ANMAX
+#EXTINF:-1 group-title="少儿/动漫频道",ANMAX
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=4
-#EXTINF:-1 group-title="地方频道",rollor
+#EXTINF:-1 group-title="综合/其他",rollor
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=5
-#EXTINF:-1 group-title="地方频道",北京少儿
+#EXTINF:-1 group-title="少儿/动漫频道",北京少儿
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=6
-#EXTINF:-1 group-title="地方频道",WB TV
+#EXTINF:-1 group-title="电影/剧集频道",WB TV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=8
-#EXTINF:-1 group-title="地方频道",bein SPORTS1
+#EXTINF:-1 group-title="体育频道",bein SPORTS1
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=15
-#EXTINF:-1 group-title="地方频道",龙华洋片
+#EXTINF:-1 group-title="电影/剧集频道",龙华洋片
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=3
-#EXTINF:-1 group-title="地方频道",CBeebies
+#EXTINF:-1 group-title="少儿/动漫频道",CBeebies
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=4
-#EXTINF:-1 group-title="地方频道",INULTRA
+#EXTINF:-1 group-title="综合/其他",INULTRA
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=5
-#EXTINF:-1 group-title="地方频道",哈哈炫动
+#EXTINF:-1 group-title="少儿/动漫频道",哈哈炫动
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=6
-#EXTINF:-1 group-title="地方频道",麦贝卡
+#EXTINF:-1 group-title="综合/其他",麦贝卡
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=8
-#EXTINF:-1 group-title="地方频道",bein SPORTS2
+#EXTINF:-1 group-title="体育频道",bein SPORTS2
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=15
-#EXTINF:-1 group-title="地方频道",TVB e
+#EXTINF:-1 group-title="港澳台频道",TVB e
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=2
-#EXTINF:-1 group-title="地方频道",龙华日韩
+#EXTINF:-1 group-title="电影/剧集频道",龙华日韩
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=3
-#EXTINF:-1 group-title="地方频道",曼迪日本台
+#EXTINF:-1 group-title="少儿/动漫频道",曼迪日本台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=4
-#EXTINF:-1 group-title="地方频道",韩国娱乐台
+#EXTINF:-1 group-title="电影/剧集频道",韩国娱乐台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=5
-#EXTINF:-1 group-title="地方频道",剪贴板频道 6
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 6
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=6
-#EXTINF:-1 group-title="地方频道",HGTV
+#EXTINF:-1 group-title="纪录/科教频道",HGTV
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=8
-#EXTINF:-1 group-title="地方频道",bein SPORTS3
+#EXTINF:-1 group-title="体育频道",bein SPORTS3
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=15
-#EXTINF:-1 group-title="地方频道",龙华偶像
+#EXTINF:-1 group-title="电影/剧集频道",龙华偶像
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=3
-#EXTINF:-1 group-title="地方频道",NICK JR
+#EXTINF:-1 group-title="少儿/动漫频道",NICK JR
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=4
-#EXTINF:-1 group-title="地方频道",Discovery
+#EXTINF:-1 group-title="纪录/科教频道",Discovery
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=5
-#EXTINF:-1 group-title="地方频道",环球旅游
+#EXTINF:-1 group-title="纪录/科教频道",环球旅游
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=6
-#EXTINF:-1 group-title="地方频道",Super Systems
+#EXTINF:-1 group-title="综合/其他",Super Systems
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=8
-#EXTINF:-1 group-title="地方频道",TVB星河
+#EXTINF:-1 group-title="电影/剧集频道",TVB星河
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=2
-#EXTINF:-1 group-title="地方频道",龙华经典
+#EXTINF:-1 group-title="电影/剧集频道",龙华经典
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=3
-#EXTINF:-1 group-title="地方频道",动画
+#EXTINF:-1 group-title="少儿/动漫频道",动画
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=4
-#EXTINF:-1 group-title="地方频道",四季线上影视
+#EXTINF:-1 group-title="电影/剧集频道",四季线上影视
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=5
-#EXTINF:-1 group-title="地方频道",中华特产
+#EXTINF:-1 group-title="综合/其他",中华特产
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=6
-#EXTINF:-1 group-title="地方频道",DMAX
+#EXTINF:-1 group-title="纪录/科教频道",DMAX
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=8
-#EXTINF:-1 group-title="地方频道",剪贴板频道 15
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 15
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=15
-#EXTINF:-1 group-title="地方频道",ASIAN ACTION
+#EXTINF:-1 group-title="电影/剧集频道",ASIAN ACTION
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=2
-#EXTINF:-1 group-title="地方频道",龙华戏剧
+#EXTINF:-1 group-title="电影/剧集频道",龙华戏剧
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=3
-#EXTINF:-1 group-title="地方频道",DREAM WORK
+#EXTINF:-1 group-title="少儿/动漫频道",DREAM WORK
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=4
-#EXTINF:-1 group-title="地方频道",求索记录
+#EXTINF:-1 group-title="纪录/科教频道",求索记录
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=6
-#EXTINF:-1 group-title="地方频道",EVE
+#EXTINF:-1 group-title="纪录/科教频道",EVE
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=8
-#EXTINF:-1 group-title="地方频道",凤凰资讯台
+#EXTINF:-1 group-title="新闻频道",凤凰资讯台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=15
-#EXTINF:-1 group-title="地方频道",ASIAN ACTOIN
+#EXTINF:-1 group-title="电影/剧集频道",ASIAN ACTOIN
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=2
-#EXTINF:-1 group-title="地方频道",龙华电影
+#EXTINF:-1 group-title="电影/剧集频道",龙华电影
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=3
-#EXTINF:-1 group-title="地方频道",剪贴板频道 4
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 4
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=4
-#EXTINF:-1 group-title="地方频道",CinemaWorld
+#EXTINF:-1 group-title="电影/剧集频道",CinemaWorld
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=5
-#EXTINF:-1 group-title="地方频道",剪贴板频道 6
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 6
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=6
-#EXTINF:-1 group-title="地方频道",剪贴板频道 8
+#EXTINF:-1 group-title="综合/其他",剪贴板频道 8
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=8
-#EXTINF:-1 group-title="地方频道",HBO
+#EXTINF:-1 group-title="电影/剧集频道",HBO
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=15
