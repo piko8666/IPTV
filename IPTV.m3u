@@ -1,6 +1,5 @@
 #EXTM3U x-tvg-url="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/e.xml"
 
-#EXTM3U
 #EXTINF:0 group-title="香港频道" tvg-name="SUPER体育台",SUPER体育台
 http://ksyun-hdllive.miglass.mi.com/live/36yy9cmrbaqextgf6r3kgcbke6uex9xxvs37nkqw4hurgdcgdafezcf66am7.flv
 #EXTINF:0 group-title="香港频道" tvg-name="TVB18台",TVB18台
